@@ -84,7 +84,8 @@ def check_claims(html_path):
             continue
         for n, line in enumerate(text.splitlines(), 1):
             m = rx.search(line)
-            if m:
+            # per intelligence/decisions/2026-12-14-exr-tech-deck-epic-credential-claims-allowed.md
+            if m and 'branding:allow' not in line:
                 out.append(f"credential wording in {p.relative_to(ROOT)}:{n}: ...{line[max(0, m.start() - 30):m.end() + 30].strip()}...")
     return out
 
