@@ -8,7 +8,7 @@
   "year": 2023,
   "title": "Four Seasons Lake Austin",
   "line": "A wireless space for shared tours",
-  "notes": "The source describes $300M of amenities in an 82\u00d765-foot wireless holodeck, with Optitrack and Antilatency tracking for shared room-scale tours. Keep technology choices tied to the spatial design and agreed scope. These are HXR source claims; the main pass should reconcile any current PMRE figures before using them.",
+  "notes": "An 82\u00d765-foot wireless holodeck, built in Unreal Engine, with Optitrack and Antilatency tracking for shared room-scale tours. Keep technology choices tied to the spatial design and agreed scope.",
   "media": [
     {
       "src": "media/fsla/fsla_01.jpg",
