@@ -2130,7 +2130,7 @@ const _buildCase=(c,sec,si)=>{
     deck.appendChild(s);allSlides.push(s);
 };
 // Adds one case, then the talk extras: the Built in Unreal chip and data-driven media for the cycler.
-const _addCase=(c,sec,si)=>{const n0=allSlides.length;_buildCase(c,sec,si);if(allSlides.length===n0)return;const sl=allSlides[allSlides.length-1];
+const _addCase=(c,sec,si)=>{const n0=allSlides.length;_buildCase(c,sec,si);if(allSlides.length===n0)return;const sl=allSlides[allSlides.length-1];sl.dataset.tier=c.tier||1;
   if(c.ue){sl.dataset.ue='1';const ch=document.createElement('div');ch.className='ue-chip';ch.textContent='Built in Unreal Engine';sl.appendChild(ch);}
   if(c.media){sl._media=c.media;sl._mediaOpts=c.mediaOpts||{imageDuration:6000};}};
 SECTIONS.forEach((sec,si)=>{
