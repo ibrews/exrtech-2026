@@ -1,0 +1,20 @@
+{
+ "id": "pmre/hxr-four-seasons",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "commit": null,
+ "pulled_at": "2026-12-14T05:25:56+00:00",
+ "files": {
+  "case.json": "27103ed103ad669e6f7a04cc5988d8b33a38b10dba7d40c2a2ab619769d13769",
+  "media/fsla/fsla_01.jpg": "ef2ace9d1a874cc508683e570ea2fce7f11ee42f7a4e9d571746b66103c44111",
+  "media/fsla/fsla_02.jpg": "766d7d3fd54c3d1fb5a005c052b74944c5eb4e5cf325a4ecb9d11383f6f47642",
+  "media/fsla/fsla_03.jpg": "1b69ddc86b94ef98261a057d02906c53a201d14da8779be802de3ccfa6dd3357",
+  "media-manifest.json": "ae8f1ba9e2531f542f569f70afd09aef3dce421e31f910a9cbd96c983794dc65",
+  "notes.txt": "1604d883da6251f1b1b052846d701fb9139ee9ead75c64ed61e98e722f3c1a14",
+  "slide.js": "5b7e1a9b4b056ec03f39be52b26acea0cdd2ef7ad021a6da4c169d4e17f178ef",
+  "source.json": "a84c362164dbf2b75717a4e9a18a525373bbf9dfac671c581a2fe9230b40c85c"
+ },
+ "support_files": {},
+ "provenance": [
+  "https://ibrews.github.io/harvardxr-keynote/#36 @811042a2a87476a045be69f8c2e2aafa50cca12c"
+ ]
+}

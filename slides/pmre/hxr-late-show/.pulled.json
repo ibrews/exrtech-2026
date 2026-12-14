@@ -1,0 +1,21 @@
+{
+ "id": "pmre/hxr-late-show",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "commit": null,
+ "pulled_at": "2026-12-14T05:25:50+00:00",
+ "files": {
+  "case.json": "550a2b01ca9bb6d7583ac1a4b4b81b8ed0b97a531fe5527a43ce767e419872ad",
+  "media/lateshow/lateshow01_early-oculus-rift_orig.jpg": "fcef4bb5a0ecd19e13fd27a55a95a2323af4c2b17a2cecbb422a66476e6e39c7",
+  "media/lateshow/lateshow02_unity.png": "4adba245e10041e04b95dbda9285b39f4ff05ed0a1cc85da8501638cb10cf9a8",
+  "media/lateshow/lateshow03_mag.png": "694ec03e892489278eec196b897f6403b288f1567a356cea78593939ac64b5b3",
+  "media/lateshow/lateshow04_vid.mp4": "841b2cb9710391371bbd53ac3ad41b71abd8937a28044c9c7ff1a90be1767ff6",
+  "media-manifest.json": "aa7613a4793b2e7ee31b94b0f3a048fc3a28e5d7c9e8a3cb6684c27df91042f8",
+  "notes.txt": "c17b8cd71c0969737e4de06dca2b91156f8a5713db6f644f9d4bccfe55bda62f",
+  "slide.js": "56a155613fdc9ab28ac6dc5491a8f88865ff5491a013fe28ea9d50b74bb2e11b",
+  "source.json": "03368e2af5ab59664f393a5d24e13cbb8edf24a420553ce1377e2299c20491e5"
+ },
+ "support_files": {},
+ "provenance": [
+  "https://ibrews.github.io/harvardxr-keynote/#8 @811042a2a87476a045be69f8c2e2aafa50cca12c"
+ ]
+}

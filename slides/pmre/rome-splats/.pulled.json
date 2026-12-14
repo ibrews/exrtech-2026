@@ -1,0 +1,18 @@
+{
+ "id": "pmre/rome-splats",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "commit": null,
+ "pulled_at": "2026-12-14T05:26:12+00:00",
+ "files": {
+  "media/rome-colosseum-flythrough-15s-1080p.mp4": "78818fa8096a94d3b5e7740c512fda743da838fa65c7b2a9ebe3ba98ad390724",
+  "media/rome-colosseum-poster.jpg": "1f1b95d875bd1293646078cbc93e5823360e68780ad3138db9f0db7b32a9257e",
+  "media/rome-hotel-flythrough-10s-1080p.mp4": "d4033d16bf51d028d6450886aaeed96cb940bfd562831c4bfd7099eed753e580",
+  "media/rome-hotel-whole-scan.jpg": "d69e3fc29412487b122c07e403e06a80071bf476b0543b9d296658745fcf64dd",
+  "slide.js": "eb2a59ea5fd37d4c96746f779f8e8d08d4c7cec38ab0db383b199d2e51abea16"
+ },
+ "support_files": {},
+ "provenance": [
+  "Rome scans: Josette Seitz / Agile Lens; XGRIDS PortalCam; MIA 2026-10-21..23",
+  "GaussianSplats3D 0.4.7 / Three.js renderer"
+ ]
+}

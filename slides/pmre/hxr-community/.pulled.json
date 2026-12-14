@@ -1,0 +1,21 @@
+{
+ "id": "pmre/hxr-community",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "commit": null,
+ "pulled_at": "2026-12-14T05:26:00+00:00",
+ "files": {
+  "case.json": "27186d25d3306920d6e05cf230003871f2d3cd286b2550a473b1a11ae6475ef6",
+  "media/community/community03_unrealnyc.jpg": "82504444a2f42200f88c90f6d7c549656bc2947685f00d81ef62f34bb51f50ac",
+  "media/community/community04_unrealnyc_peeps.jpg": "318da5e6deee7603b29ef7558e90afdc84b0eab35923178e3dd84428bc53e8bb",
+  "media/community/community05_halcyonvr.jpg": "86b044d9aafb1b1b14ec1f5a27023f9814958d000e43c9c6194d5ae1a17212ea",
+  "media/community/community06_halcyon_collage.jpg": "b09ab32a221e235b24928b8dbfe0eaeeeb1bb240980ac4ee9445a94af091d229",
+  "media-manifest.json": "09e311a1bb093eb92868cc8d101301fb8de4822e562838fbf46dad303d3e3ac8",
+  "notes.txt": "53c444f60bfee0bcc60d588604b28accbb110aabc60a13a2f60276871a019378",
+  "slide.js": "4286147b00d8f84643775f19a5264ac539725a012fc5119b748a5d09f7ca9115",
+  "source.json": "ed1c126c3c306eb564c738c3bfc12e7a16f3689f7f627355bf348844d4154996"
+ },
+ "support_files": {},
+ "provenance": [
+  "https://ibrews.github.io/harvardxr-keynote/#44 @811042a2a87476a045be69f8c2e2aafa50cca12c"
+ ]
+}

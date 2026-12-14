@@ -1,0 +1,20 @@
+{
+ "id": "pmre/hxr-royal-caribbean",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "commit": null,
+ "pulled_at": "2026-12-14T05:25:58+00:00",
+ "files": {
+  "case.json": "12a2a98843424622029864cd02da2a44d2824bbe502f6ee9f4833187969297d1",
+  "media/royal-caribbean/rc_01.jpg": "39bef953cd038ab81ac4b88e8621746cbd1cbb39a38feb1ced979cad37d17058",
+  "media/royal-caribbean/rc_02.jpg": "a5ad262a9ac9ef38dc27eb4be23de73265a9c2533f56a31d649f1b175bc16a7b",
+  "media/royal-caribbean/rc_03.jpg": "8517aecb4a761f358460be254a2941a917a5ec24ef2a614866b242797c4f0fdc",
+  "media-manifest.json": "83140a23ff2140a181a9ff8518656b57692490b77c9a2bcf85b6aa51c36d5075",
+  "notes.txt": "9a6199be0004201e8389702eccd2e048abf14e77f75ca9efdd7ccd06d6b43305",
+  "slide.js": "de75b9655a5f4e53852dfeabaa49ba6a0b6d87c0ed4d2798aba9f28d57210a26",
+  "source.json": "b9b03289e99b71c37f47e3f3950b1df6e3704e6b570192dd6102ef740025d995"
+ },
+ "support_files": {},
+ "provenance": [
+  "https://ibrews.github.io/harvardxr-keynote/#39 @811042a2a87476a045be69f8c2e2aafa50cca12c"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "pmre/hxr-intel-paid-experiments",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "commit": null,
+ "pulled_at": "2026-12-14T05:25:51+00:00",
+ "files": {
+  "case.json": "92a835fe391f9f751f46ebe342e42cefef5013d490b311314ecd736139ef3f7e",
+  "media/intel/Intel01.jpg": "3340aa30c82c681d386d3a4f7b5f3b37b3bbd421aa216078f0fbf247a5f7ef57",
+  "media/intel/Intel02.jpg": "782d9b0d319ff9f52c503315981910f8a155b82135cca8d95effc00384590ed4",
+  "media/intel/Intel03.png": "09b686fbf2e04eb0aea9a7db727c7a41049f3e865bc1be6b5eb18edba8a6d257",
+  "media-manifest.json": "b1411a2adc5f7c262e0fa0272c0139cd0e79d2e5b0c94010fcf06d861954ee74",
+  "notes.txt": "36e7e8d639b44e3fb13fd8c6bf2e7d4b7ce884cbdf504e9acd056cb9e827aa42",
+  "slide.js": "a8c90094fb7f4eccf73dda8c366470f093a782721a9d7458c5a5c36495334d5f",
+  "source.json": "dd5b5ea8c3eeba8cc8741c45a5f23fe0bb51f20ee440ae43ff0a1150657b7e05"
+ },
+ "support_files": {},
+ "provenance": [
+  "https://ibrews.github.io/harvardxr-keynote/#12 @811042a2a87476a045be69f8c2e2aafa50cca12c"
+ ]
+}

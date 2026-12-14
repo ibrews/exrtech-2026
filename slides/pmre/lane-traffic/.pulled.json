@@ -1,0 +1,18 @@
+{
+ "id": "pmre/lane-traffic",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "commit": null,
+ "pulled_at": "2026-12-14T05:31:41+00:00",
+ "files": {
+  "lane-traffic.html": "198cc5f37483ecabd660aef9972b8d7798a16e0745fc2f22864cf6f34970cc1a",
+  "slide.js": "521a9f483844d1d8bb0b560750ea0c2e0414083995c7353e01ddd5d8753b2bac"
+ },
+ "support_files": {
+  "sd-frame.js": "2341f169469f5d97f0efec6911d374eb169bff0e9c20fcbab328f3c8db16ea28",
+  "kit/sprite.js": "5fb81806123075ce04badbdca1a0105045e66e95c57864673a44a0ea926e0e3b",
+  "kit/venn-scene.js": "88872c44769a54c21639b6e69be4b410a7446c71531d198b36033029bcb253e3"
+ },
+ "provenance": [
+  "ibrews/pmre-2026-xr-chitect media/motion/lane-traffic.html @756fc24"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "pmre/nxt-blueprint-immersive",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "commit": null,
+ "pulled_at": "2026-12-14T05:26:03+00:00",
+ "files": {
+  "case.json": "ef0c872e68c285a4ded7d826c215a0b426890d552ece27cd18be165e9eec6070",
+  "media/nxtbld/bp-asset-35-a.mp4": "aeafc0c9f1953d14affbb70acdee5180f3102437fef09c43f016383592d15c5a",
+  "media/nxtbld/bp-asset-35-b.mp4": "846899ac20aec727c6523c5d73a8a61724b9e6a4d486666ce9999dd9f41136f1",
+  "media/nxtbld/bp-asset-36.png": "4868b9c93056f551cf67c2f6caaf5c061417f048838e08bcf2ba5871480ef3e7",
+  "media/nxtbld/bp-asset-37.png": "315d5d031521ff6af8b64daac34bd1f54548cb7fabb47cdf84a8bad0b171564d",
+  "media/nxtbld/bp-asset-38.png": "f12f63f33edf2b9258faba44a92ecb341e408dd7b6d4687853e35af0518d8123",
+  "media/nxtbld/bp-asset-39.png": "b9dd5c6f19d5033778727a0029f4db564bed4397d4cbac55ae668652d9fa2b1c",
+  "media/nxtbld/bp-asset-40.jpg": "fc5a147f1345003f967b0f5b9b95445baab6389f72cc36ee3570e1bc60902adf",
+  "media-manifest.json": "2c87bf9548a70183d0e2253d8bd715f8b08fbce09c5ad5b6af95854086703569",
+  "notes.txt": "f7f9cd7315f4d22cff9bbb71318a5f85000a2144144e4084cc5f34d8589f1091",
+  "slide.js": "59470b5946dce78ebefe2dfc2340d3441239d98991c27c181fce01ee5032dc51",
+  "source.json": "9debaad6f3de65a6e91990b716208cd95e89905522540916577545babb59c6c5"
+ },
+ "support_files": {},
+ "provenance": [
+  "https://ibrews.github.io/nxtbld-2026-productizing-xr/#20 @9736254f9099037e9a1155a242b0c4b27fb13ffb"
+ ]
+}

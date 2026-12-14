@@ -1,0 +1,23 @@
+{
+ "id": "pmre/hxr-statue-free-work",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "commit": null,
+ "pulled_at": "2026-12-14T05:25:33+00:00",
+ "files": {
+  "case.json": "0bea29ab5ab2c58ef544b3efb2c8f1fcc8c688811f0e2b48c16115e45832ecae",
+  "media/pivot/00_StatueOfLiberty.jpg": "a1a4d301c1e44cf74716090569d56ea8c6e1ec70dfee38aa4044bc9a94b4af95",
+  "media/pivot/pivot01_academy65.mp4": "765693374d1738f925df4685497b0de321c5fc1432bcd5e1de268e11c0712df8",
+  "media/pivot/pivot02_avenueMain360.mp4": "342673097f190c105fabe1a86fedf9d060e585438cbe7e55bdd6c40b6552d669",
+  "media/pivot/pivot03_tiltbrush.mp4": "9f6b05607e1bda407b8eda361c223643129c95f0ad7f508bdb572c67aa3d385e",
+  "media/pivot/pivot04_autodeskuniversity2017.jpg": "a0b3a8792a3d9b2dae486f07e60024c91e983e26856930794ba31307ade3e7a1",
+  "media/pivot/pivot05_article.jpg": "35239dc1933330b1988eb87415c91cc15957c835ebab892f63686ed3a8cd31c0",
+  "media-manifest.json": "0351375f5cacf45da40a4a05397143f1d2aa135bc519ffb3393a55dbff98926e",
+  "notes.txt": "3e3332a84af6a0e060cfb453e69f3e487423b3f17ace9a9d0158e869c465f97a",
+  "slide.js": "2f5878bd3a966d3d6ca00a2acbfcdb146848b9c995ed1981e2194f12a542186a",
+  "source.json": "882547c0311ad3ccf6b83bc843adfcde48a432bf649179dbfc52f9eeb0f4c696"
+ },
+ "support_files": {},
+ "provenance": [
+  "https://ibrews.github.io/harvardxr-keynote/#10 @811042a2a87476a045be69f8c2e2aafa50cca12c"
+ ]
+}

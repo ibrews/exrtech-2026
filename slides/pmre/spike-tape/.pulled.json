@@ -1,0 +1,16 @@
+{
+ "id": "pmre/spike-tape",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "commit": null,
+ "pulled_at": "2026-12-14T05:26:09+00:00",
+ "files": {
+  "slide.js": "4af31ea048a57749cad5b82e580b59b2a5e61c563d38df9a4e56af0e3c8c0178",
+  "spike-tape.html": "b675fd188fe67f628d81b46b7c63f44ab1e55396178d2187d37e9ed250acb6a9"
+ },
+ "support_files": {
+  "sd-frame.js": "fc78a3559d3449a9cca466f8d6d0e1e42d78755759d72bef8d2eb44372670f45"
+ },
+ "provenance": [
+  "ibrews/pmre-2026-xr-chitect media/motion/spike-tape.html @310afba"
+ ]
+}

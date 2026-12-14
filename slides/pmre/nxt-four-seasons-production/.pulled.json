@@ -1,0 +1,20 @@
+{
+ "id": "pmre/nxt-four-seasons-production",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "commit": null,
+ "pulled_at": "2026-12-14T05:26:06+00:00",
+ "files": {
+  "case.json": "43737041c488b0f49a13a792b3943973ec6dda840fad0c3ffa2509854274b50c",
+  "media/nxtbld/holo-prod-a.mp4": "93d5a83b33b846104debfb70f39db90a096af46e0ff3c4de36356562bc5068fd",
+  "media/nxtbld/holo-prod-b.mp4": "be5bd652c1433e44d020412b74ccda0fabc6f40d76bfc47ad0a858abf6335a36",
+  "media/nxtbld/holo-prod-c.mp4": "161e6dd30c4de6009fab790ae0cb057734b17354d88be4a5eb8f814d75785a47",
+  "media-manifest.json": "6dc449b19789afd3d72c1db512f55339149fd27d1e51356df7e73df11e55213b",
+  "notes.txt": "7efadf495e26583acc56a63b540359c1eb6bbf2acb5d476a3271f7599737baee",
+  "slide.js": "339a86f4755b3ede35fa261250b0225c8504fe674606c4983ed0755d91348951",
+  "source.json": "90b9d9be4a6463cfafb379767da3fe8f75392e7c5ae2917d6ab5e4ebab8f5140"
+ },
+ "support_files": {},
+ "provenance": [
+  "https://ibrews.github.io/nxtbld-2026-productizing-xr/#37 @9736254f9099037e9a1155a242b0c4b27fb13ffb"
+ ]
+}

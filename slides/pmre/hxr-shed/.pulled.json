@@ -1,0 +1,20 @@
+{
+ "id": "pmre/hxr-shed",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "commit": null,
+ "pulled_at": "2026-12-14T05:25:48+00:00",
+ "files": {
+  "case.json": "f810bfd8f934bcc571d45410aac5bd6891ec7bedf5df891679e837365a35de22",
+  "media/shed/Shed_Axon.png": "1f974dae76f6c3d030f7eaac2307e46509e0b0cc122db2b99ef040ee1591228b",
+  "media/shed/Shed_Photo.jpg": "e8d2a0bfe470e26ce8a49f31891ecb5ad4543db94ffeafe3ea7f6599bf751ebe",
+  "media/shed/Shed_Video.mp4": "2bac19d065cd639b0b0dc04198e6f1e47281fa1033434d7d4b9d5a77abcb96c5",
+  "media-manifest.json": "da02a18c8ad167486f70ca7e911aa09e7e12c208bfab5d0bcc86d05772beda0f",
+  "notes.txt": "c256af9a9909b531bcdf88135b063b37291fc9fc4e1684c8a33094ac05ed1eaf",
+  "slide.js": "2bf6f2e47c6608e8586bc166370ad8ea03fc07faea1eb973fab7fb459995b861",
+  "source.json": "50c7869a09cf4b23d4335c65ea8698d92f458a12c6d863f8facd4c2960437c14"
+ },
+ "support_files": {},
+ "provenance": [
+  "https://ibrews.github.io/harvardxr-keynote/#6 @811042a2a87476a045be69f8c2e2aafa50cca12c"
+ ]
+}

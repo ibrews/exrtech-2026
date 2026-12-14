@@ -1,0 +1,20 @@
+{
+ "id": "pmre/hxr-david-geffen-hall",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "commit": null,
+ "pulled_at": "2026-12-14T05:25:54+00:00",
+ "files": {
+  "case.json": "b0d8536cb70074a989eee46e7682543a840ff12cc1bb31ea1d79dcec5063b4fe",
+  "media/dgh/DavidGeffenHall01.jpg": "253b91e5f76def8376888bafe1e7d859b383c07080c976269dd1452730a5ae07",
+  "media/dgh/DavidGeffenHall02.jpg": "25f4dd2c61e66923c83f0c23c4741aa0a07e31724c4cf0d402f30d957dc14c07",
+  "media/dgh/DavidGeffenHall03.jpeg": "43ed41cb8e489eb1aee0cb4f2f2f7593883ca3535efbdc00f5a8555a7bb9987c",
+  "media-manifest.json": "b51bc4b81e4774b43bd140ffce26530e2069a19d933047c2cf0f95ff0439504b",
+  "notes.txt": "1400425d7ecdc2ef4dccacb9653405234d3decb0fa9d894374964750080ea0d7",
+  "slide.js": "b5b0cb58f6d49d3705a8cb52f2039fe469355cd55b88016a6b8325b9063e93f4",
+  "source.json": "9f7b923b6d912d29c30f637d572cf05222efa86280a3f4a51129068515cfa70d"
+ },
+ "support_files": {},
+ "provenance": [
+  "https://ibrews.github.io/harvardxr-keynote/#31 @811042a2a87476a045be69f8c2e2aafa50cca12c"
+ ]
+}

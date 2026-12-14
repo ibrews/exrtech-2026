@@ -1,0 +1,18 @@
+{
+ "id": "pmre/hxr-unreal-bet",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "commit": null,
+ "pulled_at": "2026-12-14T05:25:52+00:00",
+ "files": {
+  "case.json": "a8fe62a64ad7cb634bfa613d5943628e6720f045cf137a4bfca698c4a1558b02",
+  "media/onboardxr/brockman.mp4": "b2418e2af478302b3b25dc71678decaf300175800276b4319ab7f0bbfcdda33a",
+  "media-manifest.json": "31b9cbc52bd96f9d8a922943b97815f860f0d18503ddf20cac92fe552fc216c9",
+  "notes.txt": "78fb5a47594ce38d53ba22189675be5643fb0b55c06aac436a2e834ee39052f0",
+  "slide.js": "c1f8555dfa720f23bcdb02b725197caa5ca13a6732e79cfe0fd9d300c53bd15d",
+  "source.json": "a66a18656768bc786a79eeae5f18da1e7e2b7a8749109395578a44ea1aa9aa4f"
+ },
+ "support_files": {},
+ "provenance": [
+  "https://ibrews.github.io/harvardxr-keynote/#23 @811042a2a87476a045be69f8c2e2aafa50cca12c"
+ ]
+}

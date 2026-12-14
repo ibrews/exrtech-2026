@@ -1,0 +1,21 @@
+{
+ "id": "pmre/hxr-journey-map",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "commit": null,
+ "pulled_at": "2026-12-14T05:26:01+00:00",
+ "files": {
+  "case.json": "db7ada3df342364f27130f0ff546d80e24219976cd577ea0d926893203d9a057",
+  "media-manifest.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "monocle-white.png": "36c8db7a89a955a85285230f5d62a0c8aff24b4ba884171c9eb4ba7d78370ad1",
+  "notes.txt": "f09094f8659f8e17bb4eb4f3c3ce38ad983d7982a9901b9f14a21f34a1ea9890",
+  "slide.js": "6edf6869bf66a0463f6a738b41616f969dc85500ac5eab716a3bfb424f5d8a14",
+  "source.json": "5b5ce48bec8927399140234dcab1af6c2d5417f03bd087c46636d365755e0790",
+  "three-LICENSE.txt": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454",
+  "three.module.min.js": "6c2bfdf07626404916f34aef8cf57992926d849526bc6eb4556da96a3ba4e78c"
+ },
+ "support_files": {},
+ "provenance": [
+  "https://ibrews.github.io/harvardxr-keynote/#47 @811042a2a87476a045be69f8c2e2aafa50cca12c",
+  "three.js r164 MIT; vendored from PMRE camera-toy"
+ ]
+}
