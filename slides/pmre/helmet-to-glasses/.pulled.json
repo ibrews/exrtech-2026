@@ -1,0 +1,13 @@
+{
+ "id": "pmre/helmet-to-glasses",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/",
+ "commit": null,
+ "pulled_at": "2026-12-14T07:49:15+00:00",
+ "files": {
+  "slide.js": "b47f1bb26f0261de5389e14fd3841fcf01f048c3805f26c2f2628b3d34dc3aff"
+ },
+ "support_files": {},
+ "provenance": [
+  "Claude concept slide 2026-11-19 from Alex\u2019s glasses-objection note; Rift DK1 2012 is already in the deck. Silhouettes are generic and illustrative; no PICO or NDA hardware details."
+ ]
+}

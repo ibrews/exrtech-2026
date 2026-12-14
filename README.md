@@ -22,7 +22,7 @@ Keys: `→` / `Space` next step or slide, `←` back, `Home` / `End`, `N` (or `S
 | URL | What you get |
 |---|---|
 | `?cut=20` | The 20-minute path: every lesson with its best case, the bonus lesson and the journey map |
-| `?cut=30` | Adds the second-tier cases (Shed, Late Show, Ghosted, OnboardXR, the engine-bet clip and more) |
+| `?cut=30` | Adds the second-tier cases (Shed, Late Show, Ghosted, OnboardXR, the engine-bet clip, the helmet-to-glasses timeline and more) |
 | `?cut=full` or no parameter | The full talk, every case. An unknown value such as `?cut=abc` falls back to the 20-minute path and logs a console warning |
 
 Jump straight to a lesson with `#l1` … `#l10`, or use `#title`, `#agenda`, `#bonus`, `#map`, `#takeaways`, `#close`. Slide numbers also work (`#12`) and count the slides of the cut you opened.
