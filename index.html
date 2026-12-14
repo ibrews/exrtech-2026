@@ -302,6 +302,7 @@ window.SD=window.SD||{};
 <script src="slides/pmre/rome-splats/slide.js"></script>
 <script src="slides/pmre/sightline/slide.js"></script>
 <script src="slides/pmre/spike-tape/slide.js"></script>
+<script src="slides/pmre/studio-wheel/slide.js"></script>
 <script src="slides/pmre/the-hand/slide.js"></script>
 <!-- ── SD SLIDE MODULES END ── -->
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"}}</script>
@@ -2025,11 +2026,32 @@ const cov=document.createElement('div');cov.className='slide active';cov.dataset
 cov.innerHTML=`<div class="event-tag">EXR-TECH Community Webinar &middot; December 14, 2026</div><h1 class="talk-title">10 Lessons<br>from 10 Years</h1><p class="talk-subtitle">of Running an Unreal Engine XR Studio</p><div class="speaker-card"><div><div class="speaker-name">Alex Coulombe</div><div class="speaker-co">CEO, Agile Lens</div></div><div class="card-sep"></div><div class="event-detail">${CUT_TIER===1?'20 minutes':CUT_TIER===2?'30 minutes':'The full talk'}<br>+ Q&amp;A</div></div><img src="media/agilelens_logo.svg" alt="Agile Lens" style="position:absolute;bottom:clamp(30px,4vh,60px);left:50%;transform:translateX(-50%);height:clamp(36px,5vh,56px);opacity:.5">`;
 deck.appendChild(cov);allSlides.push(cov);
 
+// Speaker and studio intros (restored from the Harvard deck): modules built like cases, right after the cover
+const INTROS=[
+ {use:'core/intro-avatar', props:{eyebrow:'Your Speaker', name:'Alex<br>Coulombe', role:'CEO of Agile Lens',
+   bio:'Architect turned XR-chitect who has spent the last decade building spatial experiences for ambitious clients.',
+   ue5:'Theater, architecture and\nreal-time technology.', withBeard:false,
+   stats:[{n:'16',l:'Years in XR'},{n:'10',l:'Years at Agile Lens'},{n:'8',l:'Years in Unreal'},{n:'100+',l:'Projects Shipped'}]},
+  notes:'Let the sprite finish its walk, then three clicks: name and one line, the second power-up, the stat cards. Keep it to about 40 seconds; the credentials that matter come later, inside the lessons.'},
+ {use:'core/venn', props:{labels:['ARCHITECTURE','THEATER','REAL-TIME TECH'], overlaps:['theater planning','archviz','live VR theater'], center:'XR-CHITECT',
+   caption:'ALEX COULOMBE · \u201cThe job I\u2019m going to have in 5 years doesn\u2019t exist yet.\u201d \u2014 2010', beard:false},
+  notes:'2010: architecture school with a drama minor, and no job that combined architecture, theater and real-time tech. XR is the overlap. Let the sprite hop between the three, then move on.'},
+ {use:'pmre/studio-wheel', props:{kicker:'Agile Lens Immersive Design \u00b7 New York City', title:'An XR studio', lines:['Architecture','Real estate','Entertainment','\u2026and much more']},
+  notes:'Agile Lens in one picture: architecture, real estate, entertainment, and the names we have worked with. Then straight into 2016 and lesson one.'},
+ {use:'core/intro-lens', props:{name:'AGILE LENS', tagline:'IMMERSIVE DESIGN STUDIO', est:'EST. 2016', city:'NYC', footer:'', year:'2016', countFrom:2026,
+   clientsFixed:['RSC','Kennedy Center','Royal Caribbean','Lincoln Center'], clientsOthers:['Disney','CBS','Four Seasons','Waldorf Astoria','Dell','Samsung','Google']},
+  notes:'Going back in time: five clicks. The names fade, the years count back from 2026, young Alex appears in the lens, shrinks into the eyepiece and lands in 2016. Then lesson one.'},
+];
+const _introNotes=[];
+INTROS.forEach(c=>{const s=document.createElement('div');s.className='slide case-slide';s.dataset.type='intro';s.dataset.year='2016';s.dataset.section='-1';
+  SD._build(s,c,{year:'2016',accent:'teal'});deck.appendChild(s);allSlides.push(s);_introNotes.push(c.notes);});
+
 // Agenda (Four-Step Outline steps 1-2): what this covers, how long, how to join in, and why it's worth their time
 const ORDINALS=['First','Second','Third','Fourth','Fifth','Sixth','Seventh','Eighth','Ninth','Tenth'];
 const _secLabel=s=>s.lesson.short||s.lesson.title.split('\n')[0];
 if(typeof AGENDA!=='undefined'&&AGENDA){const ag=document.createElement('div');ag.className='slide slide-lesson slide-agenda';ag.dataset.type='agenda';
 ag.innerHTML=`<div class="lesson-ey"><span class="ey-yr">Agenda</span>${AGENDA.time?`<span class="ey-sep">&middot;</span><span class="ey-badge">${AGENDA.time}</span>`:''}</div><h2 class="lesson-title">${AGENDA.title||'What We\u2019ll Cover'}</h2><ol class="agenda-list" style="--ag-cols:${SECTIONS.length<=5?SECTIONS.length:Math.ceil(SECTIONS.length/2)}">${SECTIONS.map((s,i)=>`<li style="--ag:var(--${s.accent||'teal'})"><span class="ag-n">${String(i+1).padStart(2,'0')}</span><span class="ag-t">${_secLabel(s)}</span></li>`).join('')}</ol>${AGENDA.why?`<p class="lesson-tagline agenda-why">${AGENDA.why}</p>`:''}${AGENDA.questions?`<div class="lesson-tags agenda-q">${AGENDA.questions}</div>`:''}`;
+ag.dataset.hidden='1';  // skipped on purpose: the agenda is not part of the live flow
 deck.appendChild(ag);allSlides.push(ag);}
 
 // Build sections
@@ -2306,6 +2328,38 @@ deck.appendChild(cls);allSlides.push(cls);
 SD._wire();
 // Navigation
 let current=1,total=allSlides.length,direction=1;
+
+// Bottom-right tracker (from the Harvard deck): year + a mini ring with a sprite Alex standing at the current lesson
+(function(){
+  const NS='http://www.w3.org/2000/svg',el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e;};
+  const css=document.createElement('style');css.textContent='.xt{position:fixed;right:2.2%;bottom:2.5%;display:none;align-items:center;gap:8px;padding:4px 12px;background:rgba(10,12,24,.55);border-radius:14px;z-index:30;pointer-events:none;opacity:.95}.xt.on{display:flex}.xt .yr{font:600 clamp(18px,1.9vw,30px) var(--font,sans-serif);color:#e8ecf8;min-width:2.4em;text-align:right}.xt svg{width:clamp(80px,7.5vw,128px);height:auto}';
+  document.head.appendChild(css);
+  const box=document.createElement('div');box.className='xt';box.innerHTML='<span class="yr"></span>';
+  const svg=el('svg',{viewBox:'0 0 120 120'});box.appendChild(svg);document.body.appendChild(box);
+  const C=60,R=40,pos=i=>{const a=(90+i*36)*Math.PI/180;return{x:C+R*Math.cos(a),y:C+R*Math.sin(a)};};
+  svg.appendChild(el('circle',{cx:C,cy:C,r:R,fill:'none',stroke:'rgba(255,255,255,.35)','stroke-width':'3'}));
+  const dots=[];for(let i=0;i<10;i++){const p=pos(i);const d=el('circle',{cx:p.x,cy:p.y,r:3.2,fill:'rgba(255,255,255,.2)'});svg.appendChild(d);dots.push(d);}
+  const ep=el('circle',{cx:C+R*0.72,cy:C+R*0.72+14,r:5,fill:'none',stroke:'rgba(245,158,11,.5)','stroke-width':'1.5'});svg.appendChild(ep);
+  const w=el('g',{}),inner=el('g',{transform:'scale(.3)'});w.appendChild(inner);svg.appendChild(w);
+  const px=(x,y,ww,h,f)=>inner.appendChild(el('rect',{x,y,width:ww,height:h,fill:f}));
+  px(-14,-40,28,9,'#5e2f1a');px(-12,-34,24,22,'#f2c79b');px(-8,-27,6,3,'#1a1a26');px(4,-27,6,3,'#1a1a26');
+  const beard=el('g',{visibility:'hidden'});inner.appendChild(beard);beard.appendChild(el('rect',{x:-12,y:-18,width:24,height:6,fill:'#6e3a1e'}));
+  px(-12,-9,24,18,'#6a8fd6');px(-18,-8,6,14,'#6a8fd6');px(12,-8,6,14,'#6a8fd6');px(-12,9,24,14,'#3f3025');px(-12,23,24,5,'#1f150c');
+  const yr=box.querySelector('.yr');
+  let last=null;
+  setInterval(()=>{
+    const s=document.querySelector('#deck > .slide.active');if(!s){return;}
+    const ty=s.dataset.type,si=parseInt(s.dataset.section);
+    const show=(ty==='case'||ty==='lesson'||ty==='bonus')&&!isNaN(si)&&si>=0;
+    const key=show?ty+si+s.dataset.year:'';if(key===last)return;last=key;
+    box.classList.toggle('on',show);if(!show)return;
+    const bonus=ty==='bonus'||si>=10;
+    dots.forEach((d,i)=>{const past=i<si||bonus||(i===si&&ty==='lesson');d.setAttribute('fill',past?'rgba(0,212,255,.8)':i===si?'rgba(0,212,255,.45)':'rgba(255,255,255,.2)');});
+    const p=bonus?{x:+ep.getAttribute('cx'),y:+ep.getAttribute('cy')}:pos(Math.min(si,9));
+    w.setAttribute('transform','translate('+p.x+','+(p.y-4)+')');
+    const y=bonus?2026:parseInt(s.dataset.year)||2016;yr.textContent=y;beard.setAttribute('visibility',y>=2020?'visible':'hidden');
+  },200);
+})();
 function nextVisible(f,d){let i=f;for(let n=0;n<total;n++){i=(i+d+total)%total;if(allSlides[i].dataset.hidden!=='1')return i;}return f;}
 function goTo(n,fwd){if(n<0||n>=total||n===current)return;window._killAllSfx();const dir=fwd!==undefined?fwd:n>current;direction=dir?1:-1;if(window._verticalMode){const prev=allSlides[current];if(prev)prev.classList.remove('active');current=n;_primeSlideMedia(n);const next=allSlides[current];next.classList.add('active');try{next.scrollIntoView({behavior:'smooth',block:'start'});}catch(e){next.scrollIntoView();}updateHUD();updateHash();if(typeof gridEnsureSlide==='function')gridEnsureSlide();if(window.kfOnSlideEnter)window.kfOnSlideEnter();return;}const trans=(window._sdCfg||JSON.parse(localStorage.getItem('sd-cfg')||'{}')).transition||'slide';const prev=allSlides[current];prev.classList.remove('active');if(trans==='none'){prev.style.animation='';}else{let exitAnim;if(trans==='fade')exitAnim='fadeOut';else if(trans==='zoom')exitAnim=dir?'zoomOutFwd':'zoomOutBwd';else exitAnim=dir?'slideOutFwd':'slideOutBwd';prev.style.animation=exitAnim+' .4s ease forwards';setTimeout(()=>{prev.style.animation='';},450);}current=n;_primeSlideMedia(n);const next=allSlides[current];next.classList.add('active');if(trans==='none'){next.style.animation='';}else{let enterAnim;if(trans==='fade')enterAnim='fadeIn';else if(trans==='zoom')enterAnim=dir?'zoomInFwd':'zoomInBwd';else enterAnim=dir?'slideInFwd':'slideInBwd';next.style.animation=enterAnim+' .4s ease forwards';setTimeout(()=>{next.style.animation='';},450);}updateHUD();updateHash();playWhoosh();if(typeof gridEnsureSlide==='function')gridEnsureSlide();if(window.kfOnSlideEnter)window.kfOnSlideEnter();}
 function goNext(){goTo(nextVisible(current,1),true);}
@@ -2695,6 +2749,7 @@ function getSlideNotes(idx){
   }
   if(ty==='bonus')return BONUS.notes||'Bonus lesson: rally the audience. This is the call to action. Build energy and end strong.';
   if(ty==='cover')return(typeof COVER!=='undefined'&&COVER.notes)||'Welcome the audience. Wait for stragglers. Say the title, then go straight to the agenda: no bio. Mention your credentials later, in the chapter where they back up a point.';
+  if(ty==='intro'){let k=0;for(let j=0;j<idx;j++)if(allSlides[j]&&allSlides[j].dataset.type==='intro')k++;return _introNotes[k]||'';}
   if(ty==='agenda')return(typeof AGENDA!=='undefined'&&AGENDA&&AGENDA.notes)||('Tell them what you\u2019ll tell them: '+SECTIONS.map((s,i)=>(ORDINALS[i]||'Then')+', '+_secLabel(s)).join('; ')+'.'+(typeof AGENDA!=='undefined'&&AGENDA&&AGENDA.time?' It takes '+AGENDA.time+'.':'')+(typeof AGENDA!=='undefined'&&AGENDA&&AGENDA.questions?' '+AGENDA.questions+'.':'')+' Then tell them why it\u2019s worth their time'+(typeof AGENDA!=='undefined'&&AGENDA&&AGENDA.why?': '+AGENDA.why:'.')+' Pause before the first chapter.');
   if(ty==='takeaways')return(typeof TAKEAWAYS!=='undefined'&&TAKEAWAYS&&TAKEAWAYS.notes)||'Tell them what you told them: only these points, then the one action. Slow down; this is what they\u2019ll repeat to someone tomorrow.';
   if(ty==='close')return(typeof CLOSE!=='undefined'&&CLOSE.notes)||'Thank the audience. Point to the QR codes. Open for questions; the threads you left open on purpose are the ones you want them to ask about.';

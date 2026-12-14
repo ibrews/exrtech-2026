@@ -1,0 +1,11 @@
+{
+ "id": "pmre/studio-wheel",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/",
+ "commit": null,
+ "pulled_at": "2026-12-14T12:15:30+00:00",
+ "files": {
+  "slide.js": "d586263e51ee07a93ed24ae0311b83298d6fa73f156ef9da3d20f07c93111039"
+ },
+ "support_files": {},
+ "provenance": []
+}
