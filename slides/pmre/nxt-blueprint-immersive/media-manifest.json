@@ -40,12 +40,5 @@
     "source_path": "media/nxtbld/bp-asset-39.png",
     "source_sha256": "b9dd5c6f19d5033778727a0029f4db564bed4397d4cbac55ae668652d9fa2b1c",
     "transformation": "Byte-identical source copy"
-  },
-  {
-    "file": "media/nxtbld/bp-asset-40.jpg",
-    "sha256": "fc5a147f1345003f967b0f5b9b95445baab6389f72cc36ee3570e1bc60902adf",
-    "source_path": "media/nxtbld/bp-asset-40.jpg",
-    "source_sha256": "fc5a147f1345003f967b0f5b9b95445baab6389f72cc36ee3570e1bc60902adf",
-    "transformation": "Byte-identical source copy"
   }
 ]

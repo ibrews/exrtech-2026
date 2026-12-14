@@ -12,12 +12,5 @@
     "source_path": "media/ny-dbox-holodeck/04.jpg",
     "source_sha256": "69154b39d9c5ff9a079e41262e3bac413d629cfbcb484eb0cf28d4aff3ff9479",
     "transformation": "Byte-identical source copy"
-  },
-  {
-    "file": "media/ny-dbox-holodeck/05.jpg",
-    "sha256": "ef2ace9d1a874cc508683e570ea2fce7f11ee42f7a4e9d571746b66103c44111",
-    "source_path": "media/ny-dbox-holodeck/05.jpg",
-    "source_sha256": "ef2ace9d1a874cc508683e570ea2fce7f11ee42f7a4e9d571746b66103c44111",
-    "transformation": "Byte-identical source copy"
   }
 ]

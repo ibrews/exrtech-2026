@@ -1,20 +1,19 @@
 {
- "id": "pmre/hxr-dbox-holodeck",
- "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
- "commit": null,
- "pulled_at": "2026-12-14T05:25:57+00:00",
- "files": {
-  "case.json": "a6db9d2404620a6db42e276ec3377f123c90adee0bca98d6608492bc61198a83",
-  "media/ny-dbox-holodeck/02.jpg": "59196c287e0a3b59f9f9957c1723f68b309253bcb2aa0e5049096def5ef9a247",
-  "media/ny-dbox-holodeck/04.jpg": "69154b39d9c5ff9a079e41262e3bac413d629cfbcb484eb0cf28d4aff3ff9479",
-  "media/ny-dbox-holodeck/05.jpg": "ef2ace9d1a874cc508683e570ea2fce7f11ee42f7a4e9d571746b66103c44111",
-  "media-manifest.json": "a5ab26d13e98c1de0ed72412e71451011966766d1d9cc9f9e35f1259d74daf3d",
-  "notes.txt": "0cd111a8f967032d8f3a52dce14cbf9454bc72a0aee73702fa81f932356ef0db",
-  "slide.js": "055662ee154218c37ec53c26d55de6091a01882d04cdb6246a122fb0600321f3",
-  "source.json": "758103e83530358439f7681551a0b79fdc3608c33fc40122e7769b3de74343b8"
- },
- "support_files": {},
- "provenance": [
-  "https://ibrews.github.io/harvardxr-keynote/#41 @811042a2a87476a045be69f8c2e2aafa50cca12c"
- ]
+  "id": "pmre/hxr-dbox-holodeck",
+  "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+  "commit": null,
+  "pulled_at": "2026-12-14T05:25:57+00:00",
+  "files": {
+    "case.json": "a6db9d2404620a6db42e276ec3377f123c90adee0bca98d6608492bc61198a83",
+    "media/ny-dbox-holodeck/02.jpg": "59196c287e0a3b59f9f9957c1723f68b309253bcb2aa0e5049096def5ef9a247",
+    "media/ny-dbox-holodeck/04.jpg": "69154b39d9c5ff9a079e41262e3bac413d629cfbcb484eb0cf28d4aff3ff9479",
+    "media-manifest.json": "a5ab26d13e98c1de0ed72412e71451011966766d1d9cc9f9e35f1259d74daf3d",
+    "notes.txt": "0cd111a8f967032d8f3a52dce14cbf9454bc72a0aee73702fa81f932356ef0db",
+    "slide.js": "055662ee154218c37ec53c26d55de6091a01882d04cdb6246a122fb0600321f3",
+    "source.json": "758103e83530358439f7681551a0b79fdc3608c33fc40122e7769b3de74343b8"
+  },
+  "support_files": {},
+  "provenance": [
+    "https://ibrews.github.io/harvardxr-keynote/#41 @811042a2a87476a045be69f8c2e2aafa50cca12c"
+  ]
 }
