@@ -7,6 +7,8 @@ Generalized from ibrews/mia-2026-collective-pitch tools/check_branding.py. Check
     repo, are 1200x630, and are not byte-identical to the template's social.png;
   - every <link rel=icon|apple-touch-icon> resolves to a file that is not the template's favicon;
   - <title>, meta tags and the corner #brand label do not say "Spatial Deck".
+  - EXR-TECH 2026 (this fork): no slide, speaker note or module file claims a vendor credential, partnership or instructor
+    status (see CLAIM_PATTERNS). The deck's public notes must never carry those words.
 In ibrews/spatial-deck itself (the template) it exits 0 without checking. Stdlib only.
     python3 tools/check_branding.py [--html index.html]
 """
@@ -62,6 +64,31 @@ def local_path(url, owner, repo):
     return None
 
 
+CLAIM_PATTERNS = [
+    r"epic\s*games", r"epicgames", r"relationship\s+with\s+epic", r"epic(?:'|\u2019)?s?\s+(?:partner|instructor|credential|relationship)",
+    r"\bgold\b[^.\n]{0,30}\b(?:authori[sz]ed|instructor|partner|training)\b", r"authori[sz]ed\s+(?:instructor|training|partner)",
+    r"(?:certified|accredited)\s+(?:unreal\s+)?instructor",
+]
+CLAIM_SUFFIXES = {".js", ".json", ".txt", ".md", ".css", ".html"}
+
+
+def check_claims(html_path):
+    """Flag credential/partnership wording in the deck page and the PMRE modules it embeds."""
+    files = [html_path] + [p for p in sorted((ROOT / "slides").rglob("*")) if p.is_file() and p.suffix in CLAIM_SUFFIXES and "three.module" not in p.name]
+    rx = re.compile("|".join(CLAIM_PATTERNS), re.I)
+    out = []
+    for p in files:
+        try:
+            text = p.read_text(encoding="utf-8")
+        except (UnicodeDecodeError, OSError):
+            continue
+        for n, line in enumerate(text.splitlines(), 1):
+            m = rx.search(line)
+            if m:
+                out.append(f"credential wording in {p.relative_to(ROOT)}:{n}: ...{line[max(0, m.start() - 30):m.end() + 30].strip()}...")
+    return out
+
+
 def check(html_path):
     owner, repo = origin_slug()
     if repo == "spatial-deck":
@@ -102,6 +129,7 @@ def check(html_path):
             errs.append(f"favicon {href} is the template's favicon")
     if re.search(r'<div id="brand">\s*Spatial Deck', html, re.I):
         errs.append('corner #brand label still says "Spatial Deck"')
+    errs.extend(check_claims(html_path))
     return errs
 
 
