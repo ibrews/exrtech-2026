@@ -1,8 +1,8 @@
 {
  "id": "pmre/hxr-journey-map",
- "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/",
  "commit": null,
- "pulled_at": "2026-12-14T05:26:01+00:00",
+ "pulled_at": "2026-12-14T13:02:20+00:00",
  "files": {
   "case.json": "db7ada3df342364f27130f0ff546d80e24219976cd577ea0d926893203d9a057",
   "media-manifest.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",

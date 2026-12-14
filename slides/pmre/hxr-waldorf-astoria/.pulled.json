@@ -1,16 +1,17 @@
 {
  "id": "pmre/hxr-waldorf-astoria",
- "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/",
  "commit": null,
- "pulled_at": "2026-12-14T05:25:53+00:00",
+ "pulled_at": "2026-12-14T13:02:30+00:00",
  "files": {
   "case.json": "6f8dab5c3ddf20fdaee9f59afff419869762524b0329fa8ca354084bcb708a66",
   "media/waldorf-astoria-miami/01.jpg": "693bb7a75a1cfe8c978865bab7ecb97fe83424f0c3ba8b7e7cc9e764b437665b",
   "media/waldorf-astoria-miami/02.jpg": "64fb49c97e98cfbe591bd17ccf4f39a289c0f8ed7db6a7b625d851529119f7a5",
+  "media/waldorf-astoria-miami/concierge-loop.mp4": "275401fe38f80092e6359684c09b9678fe9cbca2fe98a428ea162a027daab49d",
   "media/waldorf-astoria-miami/waldorf_concierge.png": "4029a915ece7e6177382712270f4da806ee09842bd120d1eb15dfc3d2f9c3ddc",
   "media-manifest.json": "4f865e1f4d8b9980c553cacf5a9a3580cd706e8c40086bfcdb0a414c92873c01",
   "notes.txt": "b45eb95d1cccb664be6722008a78ff82a3a9828d24043ebbdc47d0208f1be68e",
-  "slide.js": "3d57847cfa7796a1c7580a220fb12123f559431707654206ba2c94771f501a48",
+  "slide.js": "218b3dec9e3d82b5e6475ad00bd6b90e3151fe9074e6ad232dfe55e5aa8d34d7",
   "source.json": "8034b7967a196b8e54710b2f3c3ffa11d0f56b014657a6b3b3a6a7744313f8c5"
  },
  "support_files": {},

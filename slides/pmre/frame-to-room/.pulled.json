@@ -1,14 +1,14 @@
 {
  "id": "pmre/frame-to-room",
- "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/",
  "commit": null,
- "pulled_at": "2026-12-14T05:26:08+00:00",
+ "pulled_at": "2026-12-14T13:02:09+00:00",
  "files": {
   "frame-to-room.html": "564410c8f58d9c09250ea306995b57b56f03e27f94e6cd6333d0effd08bfa8b9",
   "slide.js": "2f4815c3e7eb4a9f0eb854a8e969b74fe3cf61cf88c6c2021996d9f7285780fe"
  },
  "support_files": {
-  "sd-frame.js": "fc78a3559d3449a9cca466f8d6d0e1e42d78755759d72bef8d2eb44372670f45"
+  "sd-frame.js": "28d4b57592cb8dff902e94e48496d21c513e54e4032d7c7f0911b6319c46b9e3"
  },
  "provenance": [
   "ibrews/pmre-2026-xr-chitect media/motion/frame-to-room.html @310afba"

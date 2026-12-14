@@ -1,8 +1,8 @@
 {
  "id": "pmre/rome-splats",
- "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/",
  "commit": null,
- "pulled_at": "2026-12-14T05:26:12+00:00",
+ "pulled_at": "2026-12-14T13:02:37+00:00",
  "files": {
   "media/rome-colosseum-flythrough-15s-1080p.mp4": "78818fa8096a94d3b5e7740c512fda743da838fa65c7b2a9ebe3ba98ad390724",
   "media/rome-colosseum-poster.jpg": "1f1b95d875bd1293646078cbc93e5823360e68780ad3138db9f0db7b32a9257e",

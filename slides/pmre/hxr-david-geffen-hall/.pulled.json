@@ -1,8 +1,8 @@
 {
  "id": "pmre/hxr-david-geffen-hall",
- "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/",
  "commit": null,
- "pulled_at": "2026-12-14T05:25:54+00:00",
+ "pulled_at": "2026-12-14T13:02:13+00:00",
  "files": {
   "case.json": "b0d8536cb70074a989eee46e7682543a840ff12cc1bb31ea1d79dcec5063b4fe",
   "media/dgh/DavidGeffenHall01.jpg": "253b91e5f76def8376888bafe1e7d859b383c07080c976269dd1452730a5ae07",

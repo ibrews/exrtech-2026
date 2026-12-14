@@ -1,8 +1,8 @@
 {
  "id": "pmre/hxr-royal-caribbean",
- "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/",
  "commit": null,
- "pulled_at": "2026-12-14T05:25:58+00:00",
+ "pulled_at": "2026-12-14T13:02:22+00:00",
  "files": {
   "case.json": "12a2a98843424622029864cd02da2a44d2824bbe502f6ee9f4833187969297d1",
   "media/royal-caribbean/rc_01.jpg": "39bef953cd038ab81ac4b88e8621746cbd1cbb39a38feb1ced979cad37d17058",

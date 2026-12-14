@@ -8,10 +8,15 @@
   "year": 2025,
   "title": "Unreal NYC & HalcyonVR",
   "line": "Put the work in front of people",
-  "notes": "Alex organized Unreal NYC meetups. Meetups, open studios and informal demos brought developers, artists and first-time headset users into the feedback process. The four images show Unreal NYC and HalcyonVR.",
+  "notes": "The team co-founded the ACC VR community and helped launch Unreal Engine NYC. Meetups, open studios and informal demos brought developers, artists and first-time headset users into the feedback process. The four images show Unreal NYC and HalcyonVR.",
   "media": [
     {
       "src": "media/community/community03_unrealnyc.jpg",
+      "seconds": 6,
+      "loop": false
+    },
+    {
+      "src": "media/community/community04_unrealnyc_peeps.jpg",
       "seconds": 6,
       "loop": false
     },
@@ -22,11 +27,6 @@
     },
     {
       "src": "media/community/community06_halcyon_collage.jpg",
-      "seconds": 6,
-      "loop": false
-    },
-    {
-      "src": "media/community/community04_unrealnyc_peeps.jpg",
       "seconds": 6,
       "loop": false
     }

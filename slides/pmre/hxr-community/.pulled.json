@@ -1,8 +1,8 @@
 {
  "id": "pmre/hxr-community",
- "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/",
  "commit": null,
- "pulled_at": "2026-12-14T05:26:00+00:00",
+ "pulled_at": "2026-12-14T13:02:12+00:00",
  "files": {
   "case.json": "27186d25d3306920d6e05cf230003871f2d3cd286b2550a473b1a11ae6475ef6",
   "media/community/community03_unrealnyc.jpg": "82504444a2f42200f88c90f6d7c549656bc2947685f00d81ef62f34bb51f50ac",

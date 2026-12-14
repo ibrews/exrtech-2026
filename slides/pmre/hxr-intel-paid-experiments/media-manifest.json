@@ -12,5 +12,12 @@
     "source_path": "media/intel/Intel02.jpg",
     "source_sha256": "782d9b0d319ff9f52c503315981910f8a155b82135cca8d95effc00384590ed4",
     "transformation": "Byte-identical source copy"
+  },
+  {
+    "file": "media/intel/Intel03.png",
+    "sha256": "09b686fbf2e04eb0aea9a7db727c7a41049f3e865bc1be6b5eb18edba8a6d257",
+    "source_path": "media/intel/Intel03.png",
+    "source_sha256": "09b686fbf2e04eb0aea9a7db727c7a41049f3e865bc1be6b5eb18edba8a6d257",
+    "transformation": "Byte-identical source copy"
   }
 ]

@@ -1,8 +1,8 @@
 {
  "id": "pmre/hxr-late-show",
- "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/",
  "commit": null,
- "pulled_at": "2026-12-14T05:25:50+00:00",
+ "pulled_at": "2026-12-14T13:02:21+00:00",
  "files": {
   "case.json": "550a2b01ca9bb6d7583ac1a4b4b81b8ed0b97a531fe5527a43ce767e419872ad",
   "media/lateshow/lateshow01_early-oculus-rift_orig.jpg": "fcef4bb5a0ecd19e13fd27a55a95a2323af4c2b17a2cecbb422a66476e6e39c7",

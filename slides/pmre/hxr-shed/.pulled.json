@@ -1,8 +1,8 @@
 {
  "id": "pmre/hxr-shed",
- "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/",
  "commit": null,
- "pulled_at": "2026-12-14T05:25:48+00:00",
+ "pulled_at": "2026-12-14T13:02:24+00:00",
  "files": {
   "case.json": "f810bfd8f934bcc571d45410aac5bd6891ec7bedf5df891679e837365a35de22",
   "media/shed/Shed_Axon.png": "1f974dae76f6c3d030f7eaac2307e46509e0b0cc122db2b99ef040ee1591228b",

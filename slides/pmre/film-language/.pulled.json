@@ -1,14 +1,14 @@
 {
  "id": "pmre/film-language",
- "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/",
  "commit": null,
- "pulled_at": "2026-12-14T05:26:08+00:00",
+ "pulled_at": "2026-12-14T13:02:08+00:00",
  "files": {
-  "film-language.html": "fabc6d3a4be4d8e205fc91b081ccd594083bf9997adb59ae7a16c28b942d9735",
-  "slide.js": "f12013f5cfe639c4745a3e5fad098b6328af9c20ea5218a8fa305225c3992bfb"
+  "film-language.html": "2c43e0ed6431e5bacdbf6f36e9a559f97c1212d16f24e8b543f32a7186086711",
+  "slide.js": "1da16f08125fc4536dadb9d021e273708dfc8fc77f6a64e0b06023e6b689f3f7"
  },
  "support_files": {
-  "sd-frame.js": "fc78a3559d3449a9cca466f8d6d0e1e42d78755759d72bef8d2eb44372670f45"
+  "sd-frame.js": "28d4b57592cb8dff902e94e48496d21c513e54e4032d7c7f0911b6319c46b9e3"
  },
  "provenance": [
   "New schematic motion illustrating cinematic language; dated primary museum/archive sources in talk/sections.js. No first-invention claims."

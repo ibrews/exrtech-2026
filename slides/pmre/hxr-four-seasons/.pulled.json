@@ -1,8 +1,8 @@
 {
  "id": "pmre/hxr-four-seasons",
- "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/",
  "commit": null,
- "pulled_at": "2026-12-14T05:25:56+00:00",
+ "pulled_at": "2026-12-14T13:02:16+00:00",
  "files": {
   "case.json": "27103ed103ad669e6f7a04cc5988d8b33a38b10dba7d40c2a2ab619769d13769",
   "media/fsla/fsla_01.jpg": "ef2ace9d1a874cc508683e570ea2fce7f11ee42f7a4e9d571746b66103c44111",

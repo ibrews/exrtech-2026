@@ -1,14 +1,14 @@
 {
  "id": "pmre/the-hand",
- "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/v8/",
+ "pulled_from": "https://ibrews.github.io/pmre-2026-xr-chitect/",
  "commit": null,
- "pulled_at": "2026-12-14T05:26:10+00:00",
+ "pulled_at": "2026-12-14T13:02:39+00:00",
  "files": {
-  "slide.js": "b74a6f2807628537c75091560bb1ab7ec3fb765ecaf1cf976ff9352fa587f2eb",
-  "the-hand.html": "20b2a2fb650bec573d29a8f724f2d1f4fa073599ec738bec0af03ff8ae91ef1d"
+  "slide.js": "3aa222b875809f8636dc15bb76b0382843b14db73bcc46baf1868b408f9a4f86",
+  "the-hand.html": "ad7bbd7fc979878712fac63223de016a253374c790a07536a73ae065f8d6a773"
  },
  "support_files": {
-  "sd-frame.js": "fc78a3559d3449a9cca466f8d6d0e1e42d78755759d72bef8d2eb44372670f45"
+  "sd-frame.js": "28d4b57592cb8dff902e94e48496d21c513e54e4032d7c7f0911b6319c46b9e3"
  },
  "provenance": [
   "ibrews/pmre-2026-xr-chitect media/motion/the-hand.html @310afba"
